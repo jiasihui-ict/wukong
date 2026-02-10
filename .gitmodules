@@ -1,0 +1,3 @@
+[submodule "wukong-src"]
+    path = wukong-src
+    url = https://github.com/jiasihui-ict/WuKong-src.git
